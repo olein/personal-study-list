@@ -1,8 +1,8 @@
 ## Personal Study List
 <!-- BLOG-POST-LIST:START -->
-- [You don&#39;t need React to get a component library](https://foojay.io/today/server-side-ui-components-with-shadleaf/)
-- [Why Use Jakarta EE in 2027: The Technical Case](https://foojay.io/today/why-jakartaee-2027/)
-- [Trading maintenance branches for build complexity](https://foojay.io/today/trading-maintenance-branches-build-complexity/)
-- [Java Isn&#39;t a Slow Language: Three Versions of an io_uring Read](https://foojay.io/today/java-isnt-slow-three-versions-of-an-io-uring-read/)
-- [You Can Delete Feign Now: Spring Boot 4&#39;s Built-in HTTP Clients](https://foojay.io/today/spring-boot-4-http-interface-clients/)
+- [Foojay Podcast Spotify Wrapped 2026](https://foojay.io/today/foojay-podcast-spotify-wrapped-2026/)
+- [Fast Start-up for GPU Java: TornadoVM v8.0.0 with Project Leyden and GraalVM Native Image](https://foojay.io/today/fast-start-up-for-gpu-java-tornadovm-leyden-graalvm-native-image/)
+- [DPoP with pac4j: from OpenID Connect login to a protected Java API](https://foojay.io/today/dpop-with-pac4j/)
+- [Catching LLM Lies in Java: When Your Model Passes Every Check](https://foojay.io/today/catching-llm-lies-in-java/)
+- [Big-O, Ω, and Θ notations explained: How to Analyze Algorithm Efficiency in Java](https://foojay.io/today/asymptotic-analysis-in-java/)
 <!-- BLOG-POST-LIST:END -->  
