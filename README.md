@@ -1,8 +1,8 @@
 ## Personal Study List
 <!-- BLOG-POST-LIST:START -->
-- [Foojay Podcast Spotify Wrapped 2026](https://foojay.io/today/foojay-podcast-spotify-wrapped-2026/)
-- [Fast Start-up for GPU Java: TornadoVM v8.0.0 with Project Leyden and GraalVM Native Image](https://foojay.io/today/fast-start-up-for-gpu-java-tornadovm-leyden-graalvm-native-image/)
-- [DPoP with pac4j: from OpenID Connect login to a protected Java API](https://foojay.io/today/dpop-with-pac4j/)
-- [Catching LLM Lies in Java: When Your Model Passes Every Check](https://foojay.io/today/catching-llm-lies-in-java/)
-- [Big-O, Ω, and Θ notations explained: How to Analyze Algorithm Efficiency in Java](https://foojay.io/today/asymptotic-analysis-in-java/)
+- [more-log4j2-2.2.0 has been released](https://foojay.io/today/more-log4j2-2-2-0-released/)
+- [How One Large Java Fleet Enabled Transparent Huge Pages Without the Memory Bloat](https://foojay.io/today/how-one-large-java-fleet-enabled-transparent-huge-pages-without-the-memory-bloat/)
+- [From Spring Data JPA to MongoDB](https://foojay.io/today/from-spring-data-jpa-to-mongodb/)
+- [Building Android Apps from Plain Jars: Qt for Java Without Gradle](https://foojay.io/today/qtjambi-android-apps-without-gradle/)
+- [Why I built rulii, an open-source rule engine for Java](https://foojay.io/today/why-rulii/)
 <!-- BLOG-POST-LIST:END -->  
