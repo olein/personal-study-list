@@ -1,8 +1,8 @@
 ## Personal Study List
 <!-- BLOG-POST-LIST:START -->
-- [more-log4j2-2.2.0 has been released](https://foojay.io/today/more-log4j2-2-2-0-released/)
-- [How One Large Java Fleet Enabled Transparent Huge Pages Without the Memory Bloat](https://foojay.io/today/how-one-large-java-fleet-enabled-transparent-huge-pages-without-the-memory-bloat/)
-- [From Spring Data JPA to MongoDB](https://foojay.io/today/from-spring-data-jpa-to-mongodb/)
-- [Building Android Apps from Plain Jars: Qt for Java Without Gradle](https://foojay.io/today/qtjambi-android-apps-without-gradle/)
-- [Why I built rulii, an open-source rule engine for Java](https://foojay.io/today/why-rulii/)
+- [The JPA stock race your Spring test can hide](https://foojay.io/today/jpa-stock-race-spring-tests/)
+- [Java’s AOT Cache from Java 24 to Java 28: What Each Version Adds](https://foojay.io/today/java-aot-cache-java-24-to-28/)
+- [Java EventBus Request-Reply with AppRook](https://foojay.io/today/java-eventbus-request-reply-with-approok/)
+- [From Eval Score to Release Decision: harness-evals in a Harness Pipeline](https://foojay.io/today/eval-score-to-release-decision-harness-evals/)
+- [What High-Frequency Trading Can Teach Your Java App About Latency](https://foojay.io/today/what-high-frequency-trading-can-teach-your-java-app-about-latency/)
 <!-- BLOG-POST-LIST:END -->  
